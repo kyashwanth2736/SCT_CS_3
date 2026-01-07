@@ -32,9 +32,11 @@ Enter a password to check: Yashu@1271
 Password Strength: Very Strong
 
 
+
 Enter a password to check: yashu@1271
 
 Password Strength: Strong
+
 
 
 Enter a password to check: yashu1271
@@ -42,14 +44,17 @@ Enter a password to check: yashu1271
 Password Strength: Moderate
 
 
+
 Enter a password to check: Yashu1271
 
 Password Strength: Strong
 
 
+
 Enter a password to check: Yashu
 
 Password Strength: Weak
+
 
 
 Enter a password to check: yashu
